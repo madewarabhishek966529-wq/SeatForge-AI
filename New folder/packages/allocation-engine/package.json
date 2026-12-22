@@ -1,0 +1,12 @@
+{
+  "name": "@seatforge/allocation-engine",
+  "version": "1.0.0",
+  "main": "src/engine.ts",
+  "scripts": {
+    "test": "tsx tests/engine.test.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
