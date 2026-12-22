@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "esModuleInterop": true,
+    "composite": true,
+    "rootDir": "../..",
+    "outDir": "dist",
+    "types": ["node"],
+    "skipLibCheck": true
+  },
+  "include": ["src", "../../packages/allocation-engine/src", "../../packages/shared-types/src"],
+  "references": [{ "path": "../../packages/allocation-engine" }, { "path": "../../packages/shared-types" }]
+}

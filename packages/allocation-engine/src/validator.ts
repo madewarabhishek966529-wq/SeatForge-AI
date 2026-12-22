@@ -48,6 +48,7 @@ export function validate(input: EngineInput, output: EngineOutput): ValidationRe
     for (let j = i + 1; j < output.assignments.length; j++) {
       const a1 = output.assignments[i];
       const a2 = output.assignments[j];
+      if (!a1 || !a2) continue;
       const s1 = seatMap.get(a1.seatId);
       const s2 = seatMap.get(a2.seatId);
       const c1 = candidateMap.get(a1.registrationId);

@@ -9,7 +9,7 @@ const sampleInput: EngineInput = {
   config: { separateSameGroupAdjacent: true, separateSameSubjectAdjacent: false },
   candidates: [
     { registrationId: 'r1', candidateId: 'c1', subjectCode: 'CS101', groupCode: 'G1', requiresAccessibleSeat: false },
-    { registrationId: 'r2', candidateId: 'c2', subjectCode: 'CS101', groupCode: 'G1', requiresAccessibleSeat: false },
+    { registrationId: 'r2', candidateId: 'c2', subjectCode: 'CS101', groupCode: 'G2', requiresAccessibleSeat: false },
     { registrationId: 'r3', candidateId: 'c3', subjectCode: 'CS102', groupCode: 'G2', requiresAccessibleSeat: true },
   ],
   rooms: [

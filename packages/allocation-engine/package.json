@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "main": "src/engine.ts",
   "scripts": {
-    "test": "tsx tests/engine.test.ts"
+    "build": "tsc -p tsconfig.json",
+    "test": "tsx tests/engine.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
     "tsx": "^4.19.0",

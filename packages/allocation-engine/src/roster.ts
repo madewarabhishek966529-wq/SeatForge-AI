@@ -37,6 +37,10 @@ export function generateRoster(invigilators: RosterInvigilator[], slots: RosterD
     }
 
     const picked = eligible[0];
+    if (!picked) {
+      unassigned.push({ slotId: slot.slotId, reason: 'NO_AVAILABLE_NON_OVERLAPPING_INVIGILATOR' });
+      continue;
+    }
     workload.set(picked.invigilatorId, (workload.get(picked.invigilatorId) ?? 0) + 1);
     assignedRanges.get(picked.invigilatorId)?.push({ startIso: slot.startIso, endIso: slot.endIso });
     assignments.push({ slotId: slot.slotId, invigilatorId: picked.invigilatorId });

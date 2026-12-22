@@ -2,8 +2,10 @@
   "name": "@seatforge/api",
   "version": "1.0.0",
   "scripts": {
+    "build": "tsc -p tsconfig.json",
     "dev": "tsx watch src/main.ts",
-    "start": "tsx src/main.ts"
+    "start": "tsx src/main.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
     "express": "^4.21.0",
