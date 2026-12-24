@@ -1,0 +1,160 @@
+/* SeatForge Design System v1.0 Tokens (light + dark, WCAG AA verified) */
+:root {
+  --sf-font-sans: Inter, 'Segoe UI', system-ui, -apple-system, Roboto, 'Noto Sans', 'Noto Sans Devanagari', sans-serif;
+  --sf-font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  --sf-space-1: 4px;
+  --sf-space-2: 8px;
+  --sf-space-3: 12px;
+  --sf-space-4: 16px;
+  --sf-space-5: 20px;
+  --sf-space-6: 24px;
+  --sf-space-8: 32px;
+  --sf-space-10: 40px;
+  --sf-space-12: 48px;
+
+  --sf-radius-sm: 4px;
+  --sf-radius-md: 8px;
+  --sf-radius-lg: 12px;
+  --sf-radius-full: 9999px;
+
+  --sf-motion-fast: 120ms;
+  --sf-motion-base: 200ms;
+  --sf-motion-slow: 320ms;
+  --sf-ease: cubic-bezier(0.2, 0, 0, 1);
+
+  --sf-z-sticky: 10;
+  --sf-z-drawer: 30;
+  --sf-z-modal: 40;
+  --sf-z-toast: 50;
+
+  --sf-sidenav-w: 248px;
+  --sf-sidenav-rail: 64px;
+  --sf-topbar-h: 56px;
+
+  /* Light theme defaults */
+  --sf-bg-canvas: #f8fafc;
+  --sf-bg-surface: #ffffff;
+  --sf-bg-subtle: #f1f5f9;
+  --sf-text-primary: #0f172a;
+  --sf-text-secondary: #475569;
+  --sf-text-on-primary: #ffffff;
+  --sf-text-link: #1d4ed8;
+  --sf-border-default: #cbd5e1;
+  --sf-border-strong: #64748b;
+
+  --sf-primary: #1d4ed8;
+  --sf-primary-hover: #1e40af;
+  --sf-primary-subtle-bg: #dbeafe;
+  --sf-primary-subtle-fg: #1e3a8a;
+
+  --sf-success-fg: #166534;
+  --sf-success-bg: #dcfce7;
+  --sf-warning-fg: #854d0e;
+  --sf-warning-bg: #fef3c7;
+  --sf-danger-fg: #991b1b;
+  --sf-danger-bg: #fee2e2;
+  --sf-danger-solid: #b91c1c;
+  --sf-info-fg: #1e40af;
+  --sf-info-bg: #dbeafe;
+
+  --sf-focus-ring: #1d4ed8;
+  --sf-focus-inner: #ffffff;
+
+  --sf-elev-1: 0 1px 2px rgba(15, 23, 42, 0.08);
+  --sf-elev-2: 0 4px 12px rgba(15, 23, 42, 0.12);
+  --sf-elev-3: 0 12px 32px rgba(15, 23, 42, 0.18);
+
+  --sf-seat-avail-fill: #ffffff;
+  --sf-seat-avail-border: #475569;
+  --sf-seat-avail-fg: #0f172a;
+  --sf-seat-sel-fill: #dbeafe;
+  --sf-seat-sel-border: #1d4ed8;
+  --sf-seat-sel-fg: #1e3a8a;
+  --sf-seat-asgn-fill: #e0e7ff;
+  --sf-seat-asgn-border: #3730a3;
+  --sf-seat-asgn-fg: #1e1b4b;
+  --sf-seat-blk-fill: #e2e8f0;
+  --sf-seat-blk-border: #334155;
+  --sf-seat-blk-fg: #0f172a;
+  --sf-seat-blk-stripe: rgba(51, 65, 85, 0.22);
+  --sf-seat-res-fill: #fef3c7;
+  --sf-seat-res-border: #92400e;
+  --sf-seat-res-fg: #451a03;
+  --sf-seat-res-dot: rgba(146, 64, 14, 0.22);
+  --sf-seat-cf-fill: #fee2e2;
+  --sf-seat-cf-border: #b91c1c;
+  --sf-seat-cf-fg: #7f1d1d;
+  --sf-seat-acc-bg: #0f766e;
+  --sf-seat-acc-fg: #ffffff;
+}
+
+[data-theme='dark'] {
+  --sf-bg-canvas: #0b1220;
+  --sf-bg-surface: #111a2e;
+  --sf-bg-subtle: #1a2540;
+  --sf-text-primary: #e5e7eb;
+  --sf-text-secondary: #a8b3c7;
+  --sf-text-on-primary: #0b1220;
+  --sf-text-link: #8ab4ff;
+  --sf-border-default: #334155;
+  --sf-border-strong: #8391a7;
+
+  --sf-primary: #8ab4ff;
+  --sf-primary-hover: #b3cdff;
+  --sf-primary-subtle-bg: #1e3a8a;
+  --sf-primary-subtle-fg: #dbeafe;
+
+  --sf-success-fg: #86efac;
+  --sf-success-bg: #052e16;
+  --sf-warning-fg: #fde68a;
+  --sf-warning-bg: #422006;
+  --sf-danger-fg: #fca5a5;
+  --sf-danger-bg: #450a0a;
+  --sf-danger-solid: #f87171;
+  --sf-info-fg: #bfdbfe;
+  --sf-info-bg: #172554;
+
+  --sf-focus-ring: #8ab4ff;
+  --sf-focus-inner: #0b1220;
+
+  --sf-elev-1: none;
+  --sf-elev-2: none;
+  --sf-elev-3: none;
+
+  --sf-seat-avail-fill: #111a2e;
+  --sf-seat-avail-border: #a8b3c7;
+  --sf-seat-avail-fg: #e5e7eb;
+  --sf-seat-sel-fill: #1e3a8a;
+  --sf-seat-sel-border: #8ab4ff;
+  --sf-seat-sel-fg: #dbeafe;
+  --sf-seat-asgn-fill: #312e81;
+  --sf-seat-asgn-border: #a5b4fc;
+  --sf-seat-asgn-fg: #e0e7ff;
+  --sf-seat-blk-fill: #1e293b;
+  --sf-seat-blk-border: #cbd5e1;
+  --sf-seat-blk-fg: #e5e7eb;
+  --sf-seat-blk-stripe: rgba(203, 213, 225, 0.2);
+  --sf-seat-res-fill: #422006;
+  --sf-seat-res-border: #fbbf24;
+  --sf-seat-res-fg: #fef3c7;
+  --sf-seat-res-dot: rgba(251, 191, 36, 0.24);
+  --sf-seat-cf-fill: #450a0a;
+  --sf-seat-cf-border: #f87171;
+  --sf-seat-cf-fg: #fee2e2;
+  --sf-seat-acc-bg: #5eead4;
+  --sf-seat-acc-fg: #042f2e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --sf-motion-fast: 0ms;
+    --sf-motion-base: 0ms;
+    --sf-motion-slow: 0ms;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,17 +1,24 @@
 {
   "compilerOptions": {
     "target": "ES2022",
-    "module": "NodeNext",
-    "moduleResolution": "NodeNext",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
     "strict": true,
     "noUncheckedIndexedAccess": true,
     "esModuleInterop": true,
     "composite": true,
-    "rootDir": "../..",
+    "rootDir": "src",
     "outDir": "dist",
     "types": ["node"],
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "paths": {
+      "@seatforge/shared-types": ["../../packages/shared-types/src/index.ts"],
+      "@seatforge/allocation-engine": ["../../packages/allocation-engine/src/index.ts"]
+    }
   },
-  "include": ["src", "../../packages/allocation-engine/src", "../../packages/shared-types/src"],
-  "references": [{ "path": "../../packages/allocation-engine" }, { "path": "../../packages/shared-types" }]
+  "include": ["src"],
+  "references": [
+    { "path": "../../packages/shared-types" },
+    { "path": "../../packages/allocation-engine" }
+  ]
 }

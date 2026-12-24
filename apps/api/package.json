@@ -8,6 +8,8 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
+    "@seatforge/shared-types": "*",
+    "@seatforge/allocation-engine": "*",
     "express": "^4.21.0",
     "cors": "^2.8.5",
     "better-sqlite3": "^11.3.0"

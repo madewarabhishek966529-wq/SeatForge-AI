@@ -1,21 +1,6 @@
-export type Role = 'ADMIN' | 'COORDINATOR' | 'INVIGILATOR' | 'VIEWER';
-
-export type SeatStatus = 'AVAILABLE' | 'BLOCKED' | 'RESERVED' | 'ACCESSIBLE';
-
-export type SessionStatus = 'DRAFT' | 'ALLOCATED' | 'PUBLISHED' | 'ARCHIVED';
-
-export interface ApiErrorEnvelope {
-  error: {
-    code: string;
-    message: string;
-    details?: Array<{ field?: string; issue: string }>;
-    requestId: string;
-  };
-}
-
-export interface PaginatedResponse<T> {
-  items: T[];
-  total: number;
-  page: number;
-  pageSize: number;
-}
+// GENERATED from docs/architecture/openapi.yaml v1.0.0 by docs/architecture/tools/build.py. Do not edit by hand; send a change request to Role 02.
+export * from "./enums";
+export * from "./dto";
+export * from "./errors";
+export * from "./operations";
+export * from "./constants";
