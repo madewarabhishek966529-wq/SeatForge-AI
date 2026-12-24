@@ -6,9 +6,14 @@
     "apps/*"
   ],
   "scripts": {
+    "dev:api": "npm run dev --workspace=apps/api",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "seed": "tsx db/seeds/dev_seed.ts",
     "build": "npm run build --workspaces --if-present",
-    "test": "npm run test --workspaces --if-present",
-    "typecheck": "tsc -b",
+    "test:engine": "tsx packages/allocation-engine/tests/engine.test.ts",
+    "test:api": "tsx tests/api.integration.test.ts",
+    "test": "npm run test:engine && npm run test:api",
+    "typecheck": "tsc -b && npm run typecheck --workspace=apps/web",
     "clean": "tsc -b --clean"
   }
 }
